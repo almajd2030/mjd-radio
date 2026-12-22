@@ -284,6 +284,11 @@ input[type="search"]:focus { border-color: var(--accent); box-shadow: 0 0 0 3px 
 .toast.show { opacity: 1; transform: translate(-50%, 0); }
 .toast.error { border-color: rgba(255, 107, 129, .55); color: #ffd7dd; }
 
+@media (max-width: 420px) {
+  .brand-text h1 { font-size: 15px; }
+  .brand-text span { font-size: 10.5px; }
+  .btn-install { padding: 7px 11px; font-size: 12px; }
+}
 @media (max-width: 380px) {
   .vol { width: 44px; }
   .pb-prev, .pb-next { width: 26px; }

@@ -1,5 +1,5 @@
 // راديو محمود أبو المجد — Service Worker
-const VERSION = 'mjd-radio-v1.2.1';
+const VERSION = 'mjd-radio-v1.2.2';
 const SHELL = [
   './', './index.html', './styles.css', './manifest.webmanifest',
   './js/app.js', './js/api.js', './js/config.js', './js/map.js',
