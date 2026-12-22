@@ -56,7 +56,7 @@ function updateMediaSession(station) {
       title: station.name,
       artist: [countryName(station.countrycode, station.country), station.tags.slice(0, 2).join(' · ')]
         .filter(Boolean).join(' — '),
-      album: 'MJD راديو',
+      album: 'راديو محمود أبو المجد',
       artwork: artwork(station),
     });
     navigator.mediaSession.setActionHandler('play', () => toggle());

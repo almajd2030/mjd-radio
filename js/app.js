@@ -1,4 +1,4 @@
-// MJD راديو — منطق التطبيق
+// راديو محمود أبو المجد — منطق التطبيق
 import { countryName, ARAB_COUNTRIES, ARAB_SET, PAGE_SIZE } from './config.js';
 import { getCountries, getStationsByCountry, searchStations } from './api.js';
 import * as store from './store.js';
@@ -272,13 +272,20 @@ function updatePlayerUI() {
   if (!cur) return;
   $('#pb-logo').src = logoSrc(cur);
   $('#pb-name').textContent = cur.name;
-  $('#pb-sub').textContent = stationMeta(cur) || 'MJD راديو';
+  $('#pb-sub').textContent = stationMeta(cur) || 'راديو محمود أبو المجد';
   const playing = !player.audio.paused;
   $$('.play-toggle').forEach((b) => {
     b.classList.toggle('playing', playing);
     b.setAttribute('aria-label', playing ? 'إيقاف مؤقت' : 'تشغيل');
   });
   $('#pb-eq').classList.toggle('on', playing);
+  // جسر تطبيق أندرويد: تشغيل الخدمة الأمامية عشان الصوت يكمل والشاشة مقفولة
+  try {
+    if (window.MJDNative && cur) {
+      if (playing) window.MJDNative.playing(cur.name);
+      else window.MJDNative.paused();
+    }
+  } catch (_) { /* ignore */ }
   renderNowPlaying();
 }
 

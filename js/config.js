@@ -1,4 +1,4 @@
-// MJD راديو — إعدادات عامة
+// راديو محمود أبو المجد — إعدادات عامة
 export const API_MIRRORS = [
   'https://de1.api.radio-browser.info',
   'https://at1.api.radio-browser.info',

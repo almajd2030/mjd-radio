@@ -1,21 +1,42 @@
 {
-  "name": "MJD راديو — راديو العالم كله",
-  "short_name": "MJD راديو",
-  "description": "اختار أي دولة في العالم واسمع محطاتها. خريطة عالم، مفضلة، مؤقت نوم، وشغل في الخلفية.",
+  "name": "راديو محمود أبو المجد",
+  "short_name": "راديو أبو المجد",
+  "description": "راديو محمود أبو المجد: اختار أي دولة في العالم واسمع محطاتها. خريطة عالم، مفضلة، مؤقت نوم، وشغل في الخلفية.",
   "lang": "ar",
   "dir": "rtl",
   "start_url": "./",
   "scope": "./",
   "id": "./",
   "display": "standalone",
-  "display_override": ["standalone", "minimal-ui"],
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
   "orientation": "portrait",
   "background_color": "#070a14",
   "theme_color": "#0b0f1c",
-  "categories": ["music", "entertainment"],
+  "categories": [
+    "music",
+    "entertainment"
+  ],
   "icons": [
-    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "./icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }
