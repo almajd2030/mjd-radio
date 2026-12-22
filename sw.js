@@ -1,5 +1,5 @@
 // MJD راديو — Service Worker
-const VERSION = 'mjd-radio-v1.1.0';
+const VERSION = 'mjd-radio-v1.1.1';
 const SHELL = [
   './', './index.html', './styles.css', './manifest.webmanifest',
   './js/app.js', './js/api.js', './js/config.js', './js/map.js',

@@ -33,11 +33,17 @@ function showTab(tab) {
   window.scrollTo({ top: 0 });
 }
 
+function flagEmoji(code) {
+  if (!code || code.length !== 2) return '🌍';
+  return String.fromCodePoint(...[...code.toUpperCase()].map((c) => 127397 + c.charCodeAt(0)));
+}
+
 function flagImg(code, cls = 'flag') {
-  if (!code || code.length !== 2) return '<span class="' + cls + '">🌍</span>';
-  const cc = code.toLowerCase();
-  return `<span class="${cls}"><img src="https://flagcdn.com/w80/${cc}.png" alt="" loading="lazy"` +
-    ` onerror="this.style.display='none'"></span>`;
+  const cc = (code || '').toLowerCase();
+  const emoji = flagEmoji(code);
+  if (!code || code.length !== 2) return `<span class="${cls}">${emoji}</span>`;
+  return `<span class="${cls}"><span class="flag-emoji">${emoji}</span>` +
+    `<img src="https://flagcdn.com/w80/${cc}.png" alt="" loading="lazy" onerror="this.remove()"></span>`;
 }
 
 /* ================= الدول ================= */
